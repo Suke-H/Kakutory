@@ -3,6 +3,13 @@ import { type DiarySummary } from './DiaryList';
 // 全日記のサマリ内容
 export const AllDiarySummary: DiarySummary[] = [
     {
+        id: 2026111701,
+        title: 'CNDW2026ハンズオン解説：Kubernetes編',
+        thumbnail: '/diarySam/nikki.png',
+        date: '2026-11-17',
+        tags: ['制作'],
+    },
+    {
         id: 2026091601,
         title: '色演算パズル『#FFF』の攻略ヒント',
         thumbnail: '/images/2026091601/fff-sam.png',
